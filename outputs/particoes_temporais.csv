@@ -1,0 +1,5 @@
+particao,periodo,n
+Treinamento inicial,jan-ago/2025,47263
+Validação,set/2025,6017
+Treinamento final,jan-set/2025,53280
+Teste futuro,out-dez/2025,19249

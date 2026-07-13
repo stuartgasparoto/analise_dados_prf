@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Se você utilizar este projeto, cite o relatório técnico e a versão publicada deste repositório."
+title: "Análise e predição da severidade de acidentes em rodovias federais brasileiras — PRF 2025"
+type: software
+version: 1.0.0
+date-released: 2026-07-11
+authors:
+  - family-names: "Araújo"
+    given-names: "Gabriela Lima de"
+  - family-names: "Santos"
+    given-names: "Lucas Ferrari"
+  - family-names: "Genícola"
+    given-names: "Matheus Ardivino Zanolini"
+  - family-names: "Gasparoto"
+    given-names: "Stuart Buzan"
+  - family-names: "Silva"
+    given-names: "Thainá Cruz da"
+repository-code: "A preencher após publicação remota"
+license: "MIT"

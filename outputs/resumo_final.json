@@ -1,0 +1,149 @@
+{
+  "n": 72529,
+  "acidentes_fatais": 5210,
+  "mortos": 6043,
+  "feridos": 83550,
+  "feridos_graves": 20018,
+  "risco": {
+    "Baixo": 52036,
+    "Médio": 15283,
+    "Alto": 5210
+  },
+  "split": {
+    "train_tune": 47263,
+    "validation": 6017,
+    "train_final": 53280,
+    "test": 19249
+  },
+  "safety_threshold": 0.32499999999999996,
+  "best_default_model": "Random Forest",
+  "best_default_f1_macro": 0.4736942510352617,
+  "rf_default": {
+    "modelo": "Random Forest",
+    "accuracy": 0.6399293469790639,
+    "balanced_accuracy": 0.5211356673558064,
+    "precision_macro": 0.45931353328106406,
+    "recall_macro": 0.5211356673558064,
+    "f1_macro": 0.4736942510352617,
+    "precision_Alto": 0.27783985102420855,
+    "recall_Alto": 0.5542347696879644,
+    "f1_Alto": 0.3701314810220789,
+    "support_Alto": 1346,
+    "precision_Médio": 0.3044940385203302,
+    "recall_Médio": 0.24346125641652408,
+    "f1_Médio": 0.2705786471067645,
+    "support_Médio": 4091,
+    "precision_Baixo": 0.7956067102986534,
+    "recall_Baixo": 0.7657109759629308,
+    "f1_Baixo": 0.7803726249769415,
+    "support_Baixo": 13812,
+    "roc_auc_macro_ovr": 0.6991307440516722,
+    "pr_auc_Alto": 0.3238157053914436,
+    "pr_auc_Baixo": 0.839451311922429,
+    "pr_auc_Médio": 0.2690429990420522
+  },
+  "rf_safety": {
+    "modelo": "Random Forest - modo segurança",
+    "accuracy": 0.6283443295755624,
+    "balanced_accuracy": 0.5218347838277562,
+    "precision_macro": 0.4464512199030304,
+    "recall_macro": 0.5218347838277562,
+    "f1_macro": 0.45531323572411403,
+    "precision_Alto": 0.24320286824021511,
+    "recall_Alto": 0.6047548291233283,
+    "f1_Alto": 0.3468996377583635,
+    "support_Alto": 1346,
+    "precision_Médio": 0.29914224446032883,
+    "recall_Médio": 0.20459545343436814,
+    "f1_Médio": 0.24299608070837567,
+    "support_Médio": 4091,
+    "precision_Baixo": 0.7970085470085471,
+    "recall_Baixo": 0.756154068925572,
+    "f1_Baixo": 0.7760439887056026,
+    "support_Baixo": 13812,
+    "roc_auc_macro_ovr": 0.6991307440516722,
+    "pr_auc_Alto": 0.3238157053914436,
+    "pr_auc_Baixo": 0.839451311922429,
+    "pr_auc_Médio": 0.2690429990420522
+  },
+  "context_scenario": {
+    "modelo": "Random Forest - somente contexto",
+    "accuracy": 0.5662631825029871,
+    "balanced_accuracy": 0.4456508729766462,
+    "precision_macro": 0.40157445131049957,
+    "recall_macro": 0.4456508729766462,
+    "f1_macro": 0.40520751596370014,
+    "precision_Alto": 0.1675708257986739,
+    "recall_Alto": 0.413075780089153,
+    "f1_Alto": 0.23842195540308747,
+    "support_Alto": 1346,
+    "precision_Médio": 0.27302013422818794,
+    "recall_Médio": 0.24859447567831827,
+    "f1_Médio": 0.2602354145342886,
+    "support_Médio": 4091,
+    "precision_Baixo": 0.764132393904637,
+    "recall_Baixo": 0.6752823631624674,
+    "f1_Baixo": 0.7169651779537244,
+    "support_Baixo": 13812,
+    "roc_auc_macro_ovr": 0.6288952200752567,
+    "pr_auc_Alto": 0.1680061686999603,
+    "pr_auc_Baixo": 0.7884792131035028,
+    "pr_auc_Médio": 0.25367656179682196
+  },
+  "tests": {
+    "H1_fim_de_semana": {
+      "acidentes_fim_de_semana": 23024,
+      "dias_fim_de_semana": 104,
+      "media_diaria_fim_de_semana": 221.3846153846154,
+      "acidentes_dias_uteis": 49505,
+      "dias_uteis": 261,
+      "media_diaria_dias_uteis": 189.6743295019157,
+      "rate_ratio": 1.167182802047967,
+      "ic95": [
+        1.1490761860823264,
+        1.1855747337704723
+      ]
+    },
+    "H2_uf_fatalidade": {
+      "chi2": 990.1267957836911,
+      "gl": 26,
+      "p_value": 4.601775277440917e-192
+    },
+    "H3_contramao": {
+      "tabela_2x2": [
+        [
+          736,
+          1739
+        ],
+        [
+          4474,
+          65580
+        ]
+      ],
+      "odds_ratio": 6.203741096406996,
+      "ic95": [
+        5.662120139303935,
+        6.797171844534607
+      ],
+      "p_value": 0.0
+    },
+    "H4_pista_simples_vs_dupla": {
+      "tabela_2x2": [
+        [
+          3424,
+          31309
+        ],
+        [
+          1501,
+          29281
+        ]
+      ],
+      "odds_ratio": 2.1333876258545916,
+      "ic95": [
+        2.003670942695277,
+        2.271502104046667
+      ],
+      "p_value": 1.4790911944387773e-128
+    }
+  }
+}

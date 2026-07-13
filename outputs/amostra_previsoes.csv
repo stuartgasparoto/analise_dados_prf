@@ -1,0 +1,13 @@
+id,data_inversa,horario,uf,br,km,municipio,causa_acidente,tipo_acidente,classe_real,predicao_padrao,predicao_modo_seguranca,prob_alto,prob_baixo,prob_medio
+736569,2025-12-05,12:05:00,PE,116,87.7,BELEM DE SAO FRANCISCO,Manobra de mudança de faixa,Colisão lateral sentido oposto,Baixo,Médio,Alto,0.3356540569006376,0.2974042747274072,0.3669416683719541
+725871,2025-10-18,11:55:00,RJ,40,121.0,DUQUE DE CAXIAS,Reação tardia ou ineficiente do condutor,Tombamento,Baixo,Baixo,Baixo,0.0818452532782097,0.577826525857476,0.3403282208643152
+732539,2025-11-17,16:25:00,RS,392,21.1,RIO GRANDE,Ausência de reação do condutor,Colisão com objeto,Baixo,Baixo,Baixo,0.0776089922405864,0.6336333216381418,0.2887576861212717
+737508,2025-12-09,08:00:00,RJ,493,93.0,JAPERI,Ausência de reação do condutor,Queda de ocupante de veículo,Baixo,Baixo,Baixo,0.0907392962266665,0.6218055567027229,0.2874551470706112
+730478,2025-11-08,17:00:00,GO,60,53.6,ABADIANIA,Ingestão de álcool pelo condutor,Colisão com objeto,Alto,Baixo,Baixo,0.1554944778760863,0.457592355456331,0.3869131666675814
+738146,2025-12-12,04:00:00,MA,135,186.1,SAO MATEUS DO MARANHAO,Acessar a via sem observar a presença dos outros veículos,Colisão transversal,Alto,Alto,Alto,0.4886395600265265,0.2091526729836992,0.3022077669897744
+734099,2025-11-24,12:30:00,MT,163,1060.0,GUARANTA DO NORTE,Transitar na contramão,Colisão frontal,Alto,Alto,Alto,0.4647311395655989,0.1731695352258872,0.362099325208514
+724414,2025-10-11,19:00:00,PE,316,44.9,ARARIPINA,Ausência de sinalização,Colisão traseira,Alto,Alto,Alto,0.4570747353611118,0.1942102607384232,0.3487150039004645
+734585,2025-11-26,21:15:00,SC,282,402.9,JOACABA,Transitar na contramão,Colisão frontal,Médio,Alto,Alto,0.5724210181794362,0.1068262677041507,0.320752714116413
+738043,2025-12-11,17:20:00,MG,381,438.0,SANTA LUZIA,Retorno proibido,Colisão transversal,Médio,Médio,Médio,0.2722260411443923,0.3155600613685065,0.4122138974871022
+729035,2025-11-01,20:40:00,PE,232,431.0,SERRA TALHADA,Transitar na contramão,Colisão frontal,Médio,Alto,Alto,0.7477430063956609,0.06153742415339,0.1907195694509486
+722063,2025-10-01,15:15:00,MG,153,18.0,CENTRALINA,Reação tardia ou ineficiente do condutor,Colisão traseira,Médio,Baixo,Baixo,0.141485059208209,0.4846285334448061,0.3738864073469837

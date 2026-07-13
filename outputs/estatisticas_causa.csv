@@ -1,0 +1,70 @@
+causa_acidente,acidentes,fatais,taxa_fatal
+Acessar a via sem observar a presença dos outros veículos,7097,394,0.05551641538678315
+Acesso irregular,768,42,0.0546875
+Acostamento em desnível,167,9,0.05389221556886228
+Acumulo de areia ou detritos sobre o pavimento,308,5,0.016233766233766232
+Acumulo de água sobre o pavimento,477,16,0.033542976939203356
+Acumulo de óleo sobre o pavimento,228,3,0.013157894736842105
+Afundamento ou ondulação no pavimento,206,12,0.05825242718446602
+Animais na Pista,1305,72,0.05517241379310345
+Ausência de reação do condutor,11469,779,0.06792222512860754
+Ausência de sinalização,178,7,0.03932584269662921
+Avarias e/ou desgaste excessivo no pneu,1176,26,0.022108843537414966
+Carga excessiva e/ou mal acondicionada,256,10,0.0390625
+Chuva,1020,38,0.03725490196078431
+Condutor Dormindo,2116,135,0.06379962192816635
+Condutor deixou de manter distância do veículo da frente,4413,78,0.017675050985723997
+Condutor desrespeitou a iluminação vermelha do semáforo,268,7,0.026119402985074626
+Condutor usando celular,189,10,0.05291005291005291
+Conversão proibida,1018,48,0.047151277013752456
+Curva acentuada,203,17,0.08374384236453201
+Declive acentuado,19,0,0.0
+Deficiência do Sistema de Iluminação/Sinalização,165,24,0.14545454545454545
+Deixar de acionar o farol da motocicleta (ou similar),15,1,0.06666666666666667
+Demais Fenômenos da natureza,84,2,0.023809523809523808
+Demais falhas mecânicas ou elétricas,3385,52,0.01536189069423929
+Demais falhas na via,275,19,0.06909090909090909
+Desrespeitar a preferência no cruzamento,1259,22,0.017474185861795076
+Desvio temporário,45,2,0.044444444444444446
+Entrada inopinada do pedestre,667,203,0.30434782608695654
+Estacionar ou parar em local proibido,182,10,0.054945054945054944
+Faixas de trânsito com largura insuficiente,12,0,0.0
+Falta de acostamento,60,11,0.18333333333333332
+Falta de elemento de contenção que evite a saída do leito carroçável,59,3,0.05084745762711865
+Faróis desregulados,9,0,0.0
+Frear bruscamente,358,6,0.01675977653631285
+Fumaça,31,0,0.0
+Iluminação deficiente,157,23,0.1464968152866242
+Ingestão de substâncias psicoativas pelo condutor,62,3,0.04838709677419355
+Ingestão de álcool pelo condutor,3685,180,0.048846675712347354
+Mal súbito do condutor,546,73,0.1336996336996337
+Manobra de mudança de faixa,4016,161,0.04008964143426295
+Modificação proibida,11,2,0.18181818181818182
+Neblina,50,1,0.02
+Objeto estático sobre o leito carroçável,412,16,0.038834951456310676
+Participar de racha,22,6,0.2727272727272727
+Pedestre - Ingestão de álcool/ substâncias psicoativas,150,27,0.18
+Pedestre andava na pista,606,250,0.41254125412541254
+Pedestre cruzava a pista fora da faixa,525,130,0.24761904761904763
+Pista Escorregadia,545,23,0.04220183486238532
+Pista esburacada,232,12,0.05172413793103448
+Problema com o freio,247,19,0.07692307692307693
+Problema na suspensão,38,1,0.02631578947368421
+Reação tardia ou ineficiente do condutor,10799,528,0.04889341605704232
+Redutor de velocidade em desacordo,8,0,0.0
+Restrição de visibilidade em curvas horizontais,23,1,0.043478260869565216
+Restrição de visibilidade em curvas verticais,13,2,0.15384615384615385
+Retorno proibido,325,14,0.043076923076923075
+Semáforo com defeito,8,1,0.125
+Sinalização encoberta,2,0,0.0
+Sinalização mal posicionada,61,5,0.08196721311475409
+Sistema de drenagem ineficiente,2,0,0.0
+Suicídio (presumido),190,106,0.5578947368421052
+Trafegar com motocicleta (ou similar) entre as faixas,1325,53,0.04
+Transitar na calçada,11,0,0.0
+Transitar na contramão,2475,736,0.2973737373737374
+Transitar no Acostamento,498,65,0.13052208835341367
+Transtornos Mentais (exceto suicidio),59,10,0.1694915254237288
+Ultrapassagem Indevida,1770,302,0.17062146892655367
+Velocidade Incompatível,4088,385,0.09417808219178082
+Área urbana sem a presença de local apropriado para a travessia de pedestres,81,12,0.14814814814814814

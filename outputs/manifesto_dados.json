@@ -1,0 +1,27 @@
+{
+  "arquivo": "datatran2025.csv",
+  "sha256": "bb844d45a07b5b50f5f76011e28f47e370fa6742e9211edac5510dcbe72ce4d8",
+  "linhas": 72529,
+  "colunas": 30,
+  "ids_unicos": 72529,
+  "ids_duplicados": 0,
+  "data_min": "2025-01-01",
+  "data_max": "2025-12-31",
+  "missing_por_coluna": {
+    "classificacao_acidente": 1,
+    "regional": 2,
+    "delegacia": 22,
+    "uop": 38
+  },
+  "inconsistencia_pessoas_componentes": 3823,
+  "ambiente": {
+    "python": "3.13.5",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "scikit_learn": "1.8.0",
+    "scipy": "1.17.0",
+    "joblib": "1.5.3",
+    "plataforma": "Linux-4.4.0-x86_64-with-glibc2.41",
+    "seed": 42
+  }
+}

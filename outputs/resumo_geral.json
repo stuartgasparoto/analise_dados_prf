@@ -1,0 +1,12 @@
+{
+  "n": 72529,
+  "acidentes_fatais": 5210,
+  "mortos": 6043,
+  "feridos": 83550,
+  "feridos_graves": 20018,
+  "risco": {
+    "Baixo": 52036,
+    "Médio": 15283,
+    "Alto": 5210
+  }
+}
